@@ -1,9 +1,9 @@
 {
-  "projects": 49,
-  "tasks": 34,
+  "projects": 48,
+  "tasks": 32,
   "projectStatuses": [
     14,
-    14,
+    13,
     9,
     2,
     8,
@@ -12,10 +12,10 @@
     2
   ],
   "taskCategories": [
-    4,
-    12,
+    2,
+    11,
     4,
     6
   ],
-  "asOf": "2026-11-21"
+  "asOf": "2026-12-08"
 }
